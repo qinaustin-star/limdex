@@ -1,4 +1,4 @@
-# Trading Ecosystem
+# Limdex
 
 Review trades, protect individual copies, track deals and filter the Roblox limiteds catalog.
 
@@ -6,9 +6,9 @@ Review trades, protect individual copies, track deals and filter the Roblox limi
 
 | Project | What it does | Download |
 |---|---|---|
-| [Trade Bot Ecosystem](https://github.com/qinaustin-star/trade-bot-ecosystem) | Generate, review, prepare and send trade proposals; protect individual owned copies | [Windows](https://github.com/qinaustin-star/trade-bot-ecosystem/releases/latest) |
-| [Rolimons App](https://github.com/qinaustin-star/rolimons-app) | Trade ads, listing alerts, marketplace deals and Discord scheduling | [Windows](https://github.com/qinaustin-star/rolimons-app/releases/latest) |
-| [Catalog Extension](https://github.com/qinaustin-star/rolimons-extension) | Catalog filters, saved setups and staged exports | [Chrome](https://github.com/qinaustin-star/rolimons-extension/releases/latest) |
+| [Limdex Trades](https://github.com/qinaustin-star/trade-bot-ecosystem) | Generate, review, prepare and send trade proposals; protect individual owned copies | [Windows](https://github.com/qinaustin-star/trade-bot-ecosystem/releases/latest) |
+| [Limdex Market](https://github.com/qinaustin-star/rolimons-app) | Trade ads, listing alerts, marketplace deals and Discord scheduling | [Windows](https://github.com/qinaustin-star/rolimons-app/releases/latest) |
+| [Limdex Catalog](https://github.com/qinaustin-star/rolimons-extension) | Catalog filters, saved setups and staged exports | [Chrome](https://github.com/qinaustin-star/rolimons-extension/releases/latest) |
 
 ![Trade review](docs/screenshots/trade-review.png)
 
@@ -28,11 +28,11 @@ git clone https://github.com/qinaustin-star/rolimons-app.git "Rolimons Ecosystem
 git clone https://github.com/qinaustin-star/rolimons-extension.git "Rolimons Extension"
 ```
 
-The Catalog Extension exports item IDs and filters. The separate, optional Credential Sync extension in the Trade Bot package handles sensitive session data. You can leave it uninstalled.
+Limdex Catalog exports item IDs and filters. The optional Credential Sync extension in the Limdex Trades package handles sensitive session data. You can leave it uninstalled.
 
 [Attribution](docs/attribution.md) · [Security](SECURITY.md)
 
-Development is in the [Trade Bot](https://github.com/qinaustin-star/trade-bot-ecosystem/commits/main/),
-[Rolimons App](https://github.com/qinaustin-star/rolimons-app/commits/main/), and
-[extension](https://github.com/qinaustin-star/rolimons-extension/commits/main/) commit histories.
+Development is in the [Limdex Trades](https://github.com/qinaustin-star/trade-bot-ecosystem/commits/main/),
+[Limdex Market](https://github.com/qinaustin-star/rolimons-app/commits/main/), and
+[Limdex Catalog](https://github.com/qinaustin-star/rolimons-extension/commits/main/) commit histories.
 Each component retains its own license.
